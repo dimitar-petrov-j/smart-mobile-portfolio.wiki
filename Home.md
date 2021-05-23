@@ -4,6 +4,6 @@ Welcome! This is a portfolio wiki written to explain my advancements and improve
 
 ### Contents:
 
-## [Concepting](https://github.com/dimitar-petrov-j/smart-mobile-portfolio/wiki/Concepting) - Concepts and decision-making before designing and implementing an application
+####  [Concepting](https://github.com/dimitar-petrov-j/smart-mobile-portfolio/wiki/Concepting) - Concepts and decision-making before designing and implementing an application
 
-## [Design](https://github.com/dimitar-petrov-j/smart-mobile-portfolio/wiki/Design) - Developed and proposed sketches and designs for projects
+#### [Design](https://github.com/dimitar-petrov-j/smart-mobile-portfolio/wiki/Design) - Developed and proposed sketches and designs for projects
