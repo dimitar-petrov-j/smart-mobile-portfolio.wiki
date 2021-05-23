@@ -29,7 +29,7 @@ Have developed a concept for a local services-sharing and requesting application
 
 ## open.me - PWA Development
 
-Concepting board on trello: [img link](https://i.imgur.com/yZ1mOYE.png)
+Concepting board on trello: [image link](https://i.imgur.com/yZ1mOYE.png)
 
 ## Products
 
