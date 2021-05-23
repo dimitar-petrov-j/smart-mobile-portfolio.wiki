@@ -14,7 +14,10 @@ Have created a document for listing our progress during the week in detail and e
 
 Have developed a concept for an e-shop for utilities and tools ([link](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/old%20eshop%20idea/hack.me%20prototype.png))
 
-Have developed a concept for a neighbourhood bartering application ([design](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/Neighbourhood%20Bartering/neighbour_barter_profile.png), [sketch 1](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/Neighbourhood%20Bartering/sketch1.jpg), [sketch 2](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/Neighbourhood%20Bartering/sketch2.jpg))
+Have developed a concept for a neighbourhood bartering application 
+- [design](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/Neighbourhood%20Bartering/neighbour_barter_profile.png)
+- [sketch 1](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/Neighbourhood%20Bartering/sketch1.jpg)
+- [sketch 2](https://raw.githubusercontent.com/dimitar-petrov-j/smart-mobile-portfolio/master/hack.me/Design/Neighbourhood%20Bartering/sketch2.jpg))
 
 ## improve.me - iOS Development
 Have developed a concept for a local services-sharing and requesting application:
